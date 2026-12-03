@@ -1,4 +1,4 @@
-# Hi, I am [Your Full Name]!
+# Hi, I am [DEEPIKA MISHRA]!
 
 ## About Me
 - B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
